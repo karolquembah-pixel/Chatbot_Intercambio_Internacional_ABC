@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="abcFaviconGrad" x1="6" y1="6" x2="42" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B71D8" />
+      <stop offset="100%" stop-color="#8B7BE8" />
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="14" fill="url(#abcFaviconGrad)" />
+  <path
+    d="M13 30C17 20 31 20 35 30"
+    stroke="#FFFFFF"
+    stroke-width="2.5"
+    stroke-linecap="round"
+  />
+  <path
+    d="M15 21C19 15 29 15 33 21"
+    stroke="#DDE7FF"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-dasharray="2.5 3.5"
+  />
+  <path
+    d="M24 22V33M24 22C21.2 20.6 18 20.6 15.5 21.8V31.5C18 30.4 21.2 30.4 24 31.8M24 22C26.8 20.6 30 20.6 32.5 21.8V31.5C30 30.4 26.8 30.4 24 31.8"
+    stroke="#FFFFFF"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="13" cy="30" r="2.2" fill="#FFFFFF" />
+  <circle cx="35" cy="30" r="2.2" fill="#E8E4FF" />
+</svg>

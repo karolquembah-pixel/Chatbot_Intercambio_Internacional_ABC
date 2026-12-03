@@ -1,0 +1,55 @@
+:root {
+  /* Palette: Soft Blue, Lavender & White */
+  --color-white: #ffffff;
+  --color-bg-base: #f8faff;
+  --color-bg-soft-blue: #edf3ff;
+  --color-bg-lavender: #f3efff;
+
+  --color-blue-50: #eff4ff;
+  --color-blue-100: #dce8ff;
+  --color-blue-200: #bdd4ff;
+  --color-blue-400: #6b9bf2;
+  --color-blue-500: #4278df;
+  --color-blue-600: #2f62c9;
+  --color-blue-700: #254fa6;
+
+  --color-lavender-50: #f6f4ff;
+  --color-lavender-100: #ebe6ff;
+  --color-lavender-200: #d8ceff;
+  --color-lavender-400: #9f8ef2;
+  --color-lavender-500: #7c68e2;
+  --color-lavender-600: #6550cc;
+
+  /* Neutral / Ink tokens with accessible contrast */
+  --color-ink-primary: #1a2442;
+  --color-ink-secondary: #465375;
+  --color-ink-muted: #667396;
+  --color-border-subtle: rgba(107, 134, 214, 0.18);
+  --color-border-strong: rgba(66, 120, 223, 0.34);
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-pill: 9999px;
+
+  /* Elevation */
+  --shadow-soft: 0 10px 30px -10px rgba(47, 98, 201, 0.12), 0 4px 12px -4px rgba(124, 104, 226, 0.08);
+  --shadow-card: 0 20px 48px -18px rgba(36, 59, 122, 0.12), 0 4px 16px -6px rgba(124, 104, 226, 0.08);
+  --shadow-button: 0 10px 24px -8px rgba(47, 98, 201, 0.42);
+  --shadow-button-hover: 0 14px 28px -8px rgba(47, 98, 201, 0.5);
+
+  /* Transitions */
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 280ms;
+  --duration-slow: 600ms;
+
+  /* Layout */
+  --container-max: 1160px;
+}
