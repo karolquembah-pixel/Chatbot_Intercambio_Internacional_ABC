@@ -1,0 +1,19 @@
+{
+  "name": "dahian-chatbot",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "22.x" },
+  "workspaces": [
+    "interfaz"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w interfaz",
+    "build": "npm run build -w interfaz",
+    "chunks": "node scripts/build_chunks.js",
+    "evaluar": "node scripts/evaluar.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "minisearch": "^7.2.0"
+  }
+}

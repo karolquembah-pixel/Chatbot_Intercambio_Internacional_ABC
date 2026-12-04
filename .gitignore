@@ -1,0 +1,12 @@
+node_modules
+dist
+.env
+.vercel
+*.zip
+
+# Originales pesados o con datos personales: lo que usa el proyecto está en fuentes/
+Documentos con OCR/
+Documentos con OCR Chatbot IA/
+Documentos en Markdown/
+*.docx
+fuentes/*.pdf
