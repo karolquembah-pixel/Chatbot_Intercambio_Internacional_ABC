@@ -3,10 +3,7 @@ import { useLanguage } from '../../i18n/useLanguage';
 import { BrandLogo } from '../BrandLogo/BrandLogo';
 import { CountryFlag } from '../CountryFlag/CountryFlag';
 import { LanguageSelector } from '../LanguageSelector/LanguageSelector';
-import {
-  classifyDemoReplyKey,
-  renderAssistantMessageText,
-} from './chatDemoResponder';
+import { askChat, renderAssistantMessageText } from './chatMessages';
 import './ChatScreen.css';
 
 function createMessageId(prefix) {
@@ -29,14 +26,14 @@ export function ChatScreen({
   onBackToHome,
   onEditRoute,
 }) {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const [draft, setDraft] = useState('');
   const [isGenerating, setIsGenerating] = useState(false);
   const [copiedId, setCopiedId] = useState(null);
 
   const messagesEndRef = useRef(null);
   const textareaRef = useRef(null);
-  const responseTimerRef = useRef(null);
+  const requestRef = useRef(null);
   const copyTimerRef = useRef(null);
 
   const {
@@ -65,12 +62,10 @@ export function ChatScreen({
     });
   }, [messages, isGenerating]);
 
-  // Clean up timers on unmount
+  // Cancel the pending request and timers on unmount
   useEffect(() => {
     return () => {
-      if (responseTimerRef.current) {
-        window.clearTimeout(responseTimerRef.current);
-      }
+      requestRef.current?.abort();
       if (copyTimerRef.current) {
         window.clearTimeout(copyTimerRef.current);
       }
@@ -92,10 +87,7 @@ export function ChatScreen({
   };
 
   const handleStopGeneration = () => {
-    if (responseTimerRef.current) {
-      window.clearTimeout(responseTimerRef.current);
-      responseTimerRef.current = null;
-    }
+    requestRef.current?.abort();
     if (!isGenerating) return;
 
     setIsGenerating(false);
@@ -111,17 +103,14 @@ export function ChatScreen({
   };
 
   const handleNewConversation = () => {
-    if (responseTimerRef.current) {
-      window.clearTimeout(responseTimerRef.current);
-      responseTimerRef.current = null;
-    }
+    requestRef.current?.abort();
     setIsGenerating(false);
     setCopiedId(null);
     onUpdateMessages([createWelcomeMessage()]);
     textareaRef.current?.focus();
   };
 
-  const submitMessage = () => {
+  const submitMessage = async () => {
     const trimmed = draft.trim();
     if (!trimmed || isGenerating) return;
 
@@ -137,22 +126,27 @@ export function ChatScreen({
     resetTextareaHeight();
     setIsGenerating(true);
 
-    const demoCategory = classifyDemoReplyKey(trimmed);
+    const request = new AbortController();
+    requestRef.current = request;
+    const reply = await askChat({
+      question: trimmed,
+      routeData,
+      language,
+      messages,
+      signal: request.signal,
+    });
+    if (request.signal.aborted) return;
 
-    responseTimerRef.current = window.setTimeout(() => {
-      responseTimerRef.current = null;
-      setIsGenerating(false);
-      onUpdateMessages((prev) => [
-        ...prev,
-        {
-          id: createMessageId('demo'),
-          role: 'assistant',
-          messageType: 'demo',
-          demoCategory,
-          createdAt: Date.now(),
-        },
-      ]);
-    }, 850);
+    setIsGenerating(false);
+    onUpdateMessages((prev) => [
+      ...prev,
+      {
+        id: createMessageId('reply'),
+        role: 'assistant',
+        createdAt: Date.now(),
+        ...reply,
+      },
+    ]);
   };
 
   const handleFormSubmit = (event) => {
@@ -297,11 +291,6 @@ export function ChatScreen({
             </div>
           </section>
 
-          <p className="chat-demo-notice" role="note">
-            <span className="chat-demo-notice__dot" aria-hidden="true" />
-            <span>{t.chat.demoNotice}</span>
-          </p>
-
           <section className="chat-card" aria-label={t.chat.title}>
             <div
               className="chat-messages"
@@ -357,15 +346,40 @@ export function ChatScreen({
                         <span className="chat-msg__sender">
                           {t.chat.message.assistantName}
                         </span>
-                        {message.messageType === 'demo' && (
-                          <span className="chat-msg__demo-tag">
-                            {t.chat.message.demoBadge}
-                          </span>
-                        )}
                       </div>
 
                       <div className="chat-msg__bubble chat-msg__bubble--assistant">
                         <p className="chat-msg__text">{displayText}</p>
+                        {message.sources?.length > 0 && (
+                          <div className="chat-sources">
+                            <span className="chat-sources__title">
+                              {t.chat.sources.title}
+                            </span>
+                            <ol>
+                              {message.sources.map((source) => (
+                                <li key={source.titulo}>
+                                  <span
+                                    className={`chat-sources__type chat-sources__type--${source.tipo_fuente}`}
+                                  >
+                                    {t.chat.sources[source.tipo_fuente]}
+                                  </span>{' '}
+                                  {source.url ? (
+                                    <a
+                                      href={source.url}
+                                      target="_blank"
+                                      rel="noreferrer"
+                                    >
+                                      {source.titulo}
+                                    </a>
+                                  ) : (
+                                    source.titulo
+                                  )}
+                                  {source.entidad && ` — ${source.entidad}`}
+                                </li>
+                              ))}
+                            </ol>
+                          </div>
+                        )}
                       </div>
 
                       <div className="chat-msg__footer">
@@ -468,6 +482,7 @@ export function ChatScreen({
                   id="abc-chat-input"
                   ref={textareaRef}
                   rows={1}
+                  maxLength={2000}
                   value={draft}
                   onChange={handleDraftChange}
                   onKeyDown={handleKeyDown}

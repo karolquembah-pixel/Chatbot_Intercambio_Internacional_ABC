@@ -6,10 +6,8 @@ export const COUNTRIES = [
 
 export const ALLOWED_ROUTES = [
   { origin: 'CO', destination: 'BR' },
-  { origin: 'CO', destination: 'AR' },
   { origin: 'BR', destination: 'CO' },
   { origin: 'BR', destination: 'AR' },
-  { origin: 'AR', destination: 'CO' },
   { origin: 'AR', destination: 'BR' },
 ];
 

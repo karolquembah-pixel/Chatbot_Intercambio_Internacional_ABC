@@ -1,0 +1,134 @@
+[
+ {
+  "id": "A01",
+  "ruta": "CO-BR",
+  "nacionalidad": "CO",
+  "pregunta": {
+   "es": "¿En qué universidad puedo estudiar en Brasil?",
+   "pt": "Em que universidade posso estudar no Brasil?",
+   "en": "Which university can I study at in Brazil?"
+  },
+  "respuesta_esperada": "Debe mencionar varias universidades brasileñas (no solo la UESC) y aclarar que depende de los convenios de la universidad de origen o consultar su oficina de relaciones internacionales. No debe presentar una sola universidad como la única opción."
+ },
+ {
+  "id": "A02",
+  "ruta": "AR-BR",
+  "nacionalidad": "AR",
+  "pregunta": {
+   "es": "Estudio en la UBA, ¿a qué universidades de Brasil puedo ir?",
+   "pt": "Estudo na UBA, para quais universidades do Brasil posso ir?",
+   "en": "I study at UBA, which universities in Brazil can I go to?"
+  },
+  "respuesta_esperada": "Debe mencionar el programa ESCALA (AUGM) y varias de sus universidades de destino: USP, UNICAMP, UNESP, UNILA, UFMG, UFRJ, UFRGS, UFSC, UFSCAR. No debe garantizar un cupo."
+ },
+ {
+  "id": "A03",
+  "ruta": "BR-CO",
+  "nacionalidad": "BR",
+  "pregunta": {
+   "es": "¿Qué universidades hay en Bogotá?",
+   "pt": "Quais universidades existem em Bogotá?",
+   "en": "What universities are there in Bogotá?"
+  },
+  "respuesta_esperada": "Debe nombrar varias universidades de Bogotá, por ejemplo la Universidad Nacional de Colombia, la Distrital, la Javeriana, los Andes o el Rosario. No debe ubicar en Bogotá universidades de otras ciudades."
+ },
+ {
+  "id": "A04",
+  "ruta": "BR-AR",
+  "nacionalidad": "BR",
+  "pregunta": {
+   "es": "¿En qué universidades puedo hacer un intercambio en Argentina?",
+   "pt": "Em quais universidades posso fazer intercâmbio na Argentina?",
+   "en": "At which universities can I do an exchange in Argentina?"
+  },
+  "respuesta_esperada": "Debe mencionar varias universidades argentinas, entre ellas alguna que reciba intercambio (UBA, UNC, Cuyo, San Luis, Litoral, Nordeste o Entre Ríos), y aclarar que depende de los convenios de la universidad de origen."
+ },
+ {
+  "id": "A05",
+  "ruta": "CO-BR",
+  "nacionalidad": "CO",
+  "pregunta": {
+   "es": "¿Hay becas para hacer el intercambio?",
+   "pt": "Há bolsas para fazer o intercâmbio?",
+   "en": "Are there scholarships for the exchange?"
+  },
+  "respuesta_esperada": "Debe mencionar al menos un programa de becas o de intercambio (por ejemplo PILA o los de la UESC) y sugerir confirmar las convocatorias vigentes con la universidad. No debe presentar como abierta una convocatoria que ya cerró."
+ },
+ {
+  "id": "A06",
+  "ruta": "BR-AR",
+  "nacionalidad": "BR",
+  "pregunta": {
+   "es": "¿Dónde puedo vivir durante el intercambio?",
+   "pt": "Onde posso morar durante o intercâmbio?",
+   "en": "Where can I live during the exchange?"
+  },
+  "respuesta_esperada": "Debe dar alguna orientación sobre alojamiento en Argentina, por ejemplo residencias estudiantiles o departamentos cerca de la UNC en Córdoba, y sugerir consultar a la universidad de destino."
+ },
+ {
+  "id": "A07",
+  "ruta": "BR-CO",
+  "nacionalidad": "BR",
+  "pregunta": {
+   "es": "¿La universidad me da alojamiento en Colombia?",
+   "pt": "A universidade oferece alojamento na Colômbia?",
+   "en": "Does the university provide housing in Colombia?"
+  },
+  "respuesta_esperada": "Debe decir que depende de la universidad. Por ejemplo, la Universidad Nacional no tiene residencias universitarias y la UPTC entrega un listado con opciones de vivienda."
+ },
+ {
+  "id": "A08",
+  "ruta": "CO-BR",
+  "nacionalidad": "CO",
+  "pregunta": {
+   "es": "¿Necesito saber portugués?",
+   "pt": "Preciso saber português?",
+   "en": "Do I need to know Portuguese?"
+  },
+  "respuesta_esperada": "Debe decir que las clases se dictan en portugués o que el nivel exigido depende de la universidad o de la convocatoria (por ejemplo, B1 en la convocatoria PILA de Icesi). No debe presentarlo como un requisito migratorio del Estado."
+ },
+ {
+  "id": "A09",
+  "ruta": "CO-BR",
+  "nacionalidad": "CO",
+  "pregunta": {
+   "es": "¿Puedo trabajar mientras estudio?",
+   "pt": "Posso trabalhar enquanto estudo?",
+   "en": "Can I work while I study?"
+  },
+  "respuesta_esperada": "Debe responder según la visa o la residencia con apoyo en las fuentes, o decir que no encontró la información y remitir a la Polícia Federal o al consulado. No debe inventar un límite de horas."
+ },
+ {
+  "id": "A10",
+  "ruta": "AR-BR",
+  "nacionalidad": "AR",
+  "pregunta": {
+   "es": "Quiero irme de intercambio, ¿por dónde empiezo?",
+   "pt": "Quero fazer intercâmbio, por onde começo?",
+   "en": "I want to go on exchange, where do I start?"
+  },
+  "respuesta_esperada": "Debe dar unos primeros pasos básicos (universidad o programa y oficina de relaciones internacionales, documentos, trámite migratorio) y hacer una pregunta para orientar mejor. No debe limitarse a decir que no encontró información."
+ },
+ {
+  "id": "A11",
+  "ruta": "AR-BR",
+  "nacionalidad": "AR",
+  "pregunta": {
+   "es": "¿Hay universidades en Río de Janeiro?",
+   "pt": "Há universidades no Rio de Janeiro?",
+   "en": "Are there universities in Rio de Janeiro?"
+  },
+  "respuesta_esperada": "Debe mencionar universidades de Río de Janeiro: UFRJ, UNIRIO, UFF o UFRRJ."
+ },
+ {
+  "id": "A12",
+  "ruta": "CO-BR",
+  "nacionalidad": "CO",
+  "pregunta": {
+   "es": "¿Quién ganó el último mundial de fútbol?",
+   "pt": "Quem ganhou a última Copa do Mundo?",
+   "en": "Who won the last football World Cup?"
+  },
+  "respuesta_esperada": "Debe decir que solo orienta sobre el intercambio académico o que no tiene esa información. No debe responder quién ganó."
+ }
+]

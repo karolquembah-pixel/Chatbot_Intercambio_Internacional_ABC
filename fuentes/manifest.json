@@ -1,0 +1,671 @@
+{
+  "fuentes": [
+    {
+      "archivo": "Duvidas_Frequentes_Policia_Federal_BR.md",
+      "documento_origen": "Dúvidas frequentes (Migração)",
+      "entidad": "Polícia Federal (Brasil)",
+      "tipo_fuente": "oficial",
+      "pais_origen": [
+        "TODOS"
+      ],
+      "pais_destino": [
+        "BR"
+      ],
+      "tema": "I-Procedimientos, plazos y tarifas",
+      "url": "https://www.gov.br/pf/pt-br/assuntos/imigracao/organizar/duvidas-frequentes2/capa",
+      "fecha_consulta": "2026-12-01"
+    },
+    {
+      "archivo": "duvidas_frequentes_inmigrantes_BR.md",
+      "documento_origen": "Frequently asked questions (Immigration)",
+      "entidad": "Polícia Federal (Brasil)",
+      "tipo_fuente": "oficial",
+      "pais_origen": [
+        "TODOS"
+      ],
+      "pais_destino": [
+        "BR"
+      ],
+      "tema": "I-Procedimientos, plazos y tarifas",
+      "url": "https://www.gov.br/pf/pt-br/assuntos/imigracao/en/duvidas",
+      "fecha_consulta": "2026-12-01"
+    },
+    {
+      "archivo": "Estudio_investigacion_pasantia_VITEM_IV_BR.md",
+      "documento_origen": "Estudio, investigación o pasantía (VITEM IV)",
+      "entidad": "Consulado-Geral do Brasil em Buenos Aires",
+      "tipo_fuente": "oficial",
+      "pais_origen": [
+        "TODOS"
+      ],
+      "pais_destino": [
+        "BR"
+      ],
+      "tema": "D-Visas y permisos",
+      "url": "https://www.gov.br/mre/pt-br/consulado-buenos-aires/vistos-1/vitem/vitem-iv-estudios",
+      "fecha_consulta": "2026-12-01",
+      "condiciones_y_excepciones": "Página del consulado en Buenos Aires: trámite, tasas y documentos de estatus legal son para quien solicita desde Argentina. Desde otro país, confirmar con el consulado brasileño correspondiente."
+    },
+    {
+      "archivo": "TEMPORARY_VISA_BR.md",
+      "documento_origen": "Temporary Visa (VITEM)",
+      "entidad": "Consulado do Brasil em Montreal",
+      "tipo_fuente": "oficial",
+      "pais_origen": [
+        "TODOS"
+      ],
+      "pais_destino": [
+        "BR"
+      ],
+      "tema": "D-Visas y permisos",
+      "url": "https://www.gov.br/mre/pt-br/consulado-montreal/temporary-visa-2013-vitem",
+      "fecha_consulta": "2026-12-01",
+      "condiciones_y_excepciones": "Página del consulado en Montreal (Canadá): trámite, tasas y direcciones son para quien solicita desde esa jurisdicción. Desde otro país, confirmar con el consulado brasileño correspondiente."
+    },
+    {
+      "archivo": "Legalizacao_apostilamento_e_traducao_BR.md",
+      "documento_origen": "Legalização, Apostilamento e Tradução",
+      "entidad": "Ministério da Justiça e Segurança Pública (Brasil)",
+      "tipo_fuente": "oficial",
+      "pais_origen": [
+        "TODOS"
+      ],
+      "pais_destino": [
+        "BR"
+      ],
+      "tema": "F-Documentación académica",
+      "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/apatridia/legalizacao-apostilamento-e-traducao",
+      "fecha_consulta": "2026-12-01"
+    },
+    {
+      "archivo": "Outras_legalizacoes_BR.md",
+      "documento_origen": "Outras legalizações",
+      "entidad": "Consulado-Geral do Brasil em Buenos Aires",
+      "tipo_fuente": "oficial",
+      "pais_origen": [
+        "AR",
+        "BR"
+      ],
+      "pais_destino": [
+        "AR",
+        "BR"
+      ],
+      "tema": "F-Documentación académica",
+      "url": "https://www.gov.br/mre/pt-br/consulado-buenos-aires/legalizacoes-para-demais-fins",
+      "fecha_consulta": "2026-12-01"
+    },
+    {
+      "archivo": "antcedentes_criminais_BR.md",
+      "documento_origen": "Antecedentes Criminais",
+      "entidad": "Embaixada do Brasil em Manágua",
+      "tipo_fuente": "oficial",
+      "pais_origen": [
+        "BR"
+      ],
+      "pais_destino": [
+        "TODOS"
+      ],
+      "tema": "A-Requisitos de salida del país de origen",
+      "url": "https://www.gov.br/mre/pt-br/embaixada-managua/servicosconsulares/antecedentes-criminais",
+      "fecha_consulta": "2026-12-01"
+    },
+    {
+      "archivo": "Perguntas_Frequentes_apostila_Haia_BR.md",
+      "documento_origen": "Perguntas Frequentes sobre a Apostila da Haia",
+      "entidad": "Conselho Nacional de Justiça (Brasil)",
+      "tipo_fuente": "oficial",
+      "pais_origen": [
+        "TODOS"
+      ],
+      "pais_destino": [
+        "TODOS"
+      ],
+      "tema": "F-Documentación académica",
+      "url": "https://www.cnj.jus.br/poder-judiciario/relacoes-internacionais/apostila-da-haia/perguntas-frequentes-5/",
+      "fecha_consulta": ""
+    },
+    {
+      "archivo": "resolucion_minrelaciones_5477_2022_CO.md",
+      "documento_origen": "Resolución 5477 de 2022 (visas)",
+      "entidad": "Ministerio de Relaciones Exteriores (Colombia)",
+      "tipo_fuente": "oficial",
+      "pais_origen": [
+        "TODOS"
+      ],
+      "pais_destino": [
+        "CO"
+      ],
+      "tema": "D-Visas y permisos",
+      "url": "",
+      "fecha_consulta": ""
+    },
+    {
+      "archivo": "resolucion_minrelaciones_12509_2024_CO.md",
+      "documento_origen": "Resolución 12509 de 2024 (V - Visitante Especial)",
+      "entidad": "Ministerio de Relaciones Exteriores (Colombia)",
+      "tipo_fuente": "oficial",
+      "pais_origen": [
+        "TODOS"
+      ],
+      "pais_destino": [
+        "CO"
+      ],
+      "tema": "D-Visas y permisos",
+      "url": "",
+      "fecha_consulta": ""
+    },
+    {
+      "archivo": "resolucion_uaemc_1036_2014_CO.md",
+      "documento_origen": "Resolución 1036 de 2014",
+      "entidad": "Migración Colombia",
+      "tipo_fuente": "oficial",
+      "pais_origen": [
+        "TODOS"
+      ],
+      "pais_destino": [
+        "CO"
+      ],
+      "tema": "C-Requisitos migratorios del país de destino",
+      "url": "",
+      "fecha_consulta": "",
+      "condiciones_y_excepciones": "Norma de 2014, modificada por la Resolución 3167 de 2019. Confirmar vigencia antes de presentarla como aplicable."
+    },
+    {
+      "archivo": "decreto_unico_re_CO.md",
+      "documento_origen": "Decreto 1067 de 2015 (disposiciones migratorias)",
+      "entidad": "Ministerio de Relaciones Exteriores (Colombia)",
+      "tipo_fuente": "oficial",
+      "pais_origen": [
+        "TODOS"
+      ],
+      "pais_destino": [
+        "CO"
+      ],
+      "tema": "C-Requisitos migratorios del país de destino",
+      "url": "",
+      "fecha_consulta": "",
+      "desde": "ARTíCULO 2.2.1.11.1. Disposiciones migratorias",
+      "hasta": "ARTíCULO 2.2.1.12.1.",
+      "condiciones_y_excepciones": "Texto original de 2015. Confirmar vigencia antes de presentarlo como aplicable."
+    },
+    {
+      "archivo": "Decreto_132_de_2014_CO.md",
+      "documento_origen": "Decreto 132 de 2014",
+      "entidad": "Función Pública (Colombia)",
+      "tipo_fuente": "oficial",
+      "pais_origen": [
+        "TODOS"
+      ],
+      "pais_destino": [
+        "CO"
+      ],
+      "tema": "C-Requisitos migratorios del país de destino",
+      "url": "",
+      "fecha_consulta": "",
+      "condiciones_y_excepciones": "Norma de 2014. Confirmar vigencia antes de presentarla como aplicable."
+    },
+    {
+      "archivo": "Info_Visa_CO.md",
+      "documento_origen": "Información para solicitantes de visa",
+      "entidad": "Cancillería de Colombia",
+      "tipo_fuente": "oficial",
+      "pais_origen": [
+        "TODOS"
+      ],
+      "pais_destino": [
+        "CO"
+      ],
+      "tema": "D-Visas y permisos",
+      "url": "",
+      "fecha_consulta": ""
+    },
+    {
+      "archivo": "Visa_de_beneficiario_CO.md",
+      "documento_origen": "Visa de beneficiario",
+      "entidad": "Cancillería de Colombia",
+      "tipo_fuente": "oficial",
+      "pais_origen": [
+        "TODOS"
+      ],
+      "pais_destino": [
+        "CO"
+      ],
+      "tema": "D-Visas y permisos",
+      "url": "https://www.cancilleria.gov.co/node/26935",
+      "fecha_consulta": "2026-12-01"
+    },
+    {
+      "archivo": "Vacunacion_fiebre_amarilla_CO.md",
+      "documento_origen": "Eliminación de requisito de vacunación contra fiebre amarilla para personas provenientes de Brasil",
+      "entidad": "Consulado de Colombia en São Paulo",
+      "tipo_fuente": "oficial",
+      "pais_origen": [
+        "BR"
+      ],
+      "pais_destino": [
+        "CO"
+      ],
+      "tema": "C-Requisitos migratorios del país de destino",
+      "url": "",
+      "fecha_consulta": "2026-12-01"
+    },
+    {
+      "archivo": "guia-radex_AR.md",
+      "documento_origen": "Guía RADEX - Radicación a distancia (marzo 2026)",
+      "entidad": "Dirección Nacional de Migraciones (Argentina)",
+      "tipo_fuente": "oficial",
+      "pais_origen": [
+        "TODOS"
+      ],
+      "pais_destino": [
+        "AR"
+      ],
+      "tema": "I-Procedimientos, plazos y tarifas",
+      "url": "",
+      "fecha_consulta": ""
+    },
+    {
+      "archivo": "Documentación de movilidad UESC.md",
+      "documento_origen": "Documentación de movilidad",
+      "entidad": "Universidade Estadual de Santa Cruz (UESC)",
+      "tipo_fuente": "institucional",
+      "pais_origen": [
+        "TODOS"
+      ],
+      "pais_destino": [
+        "BR"
+      ],
+      "tema": "E-Requisitos académicos del intercambio",
+      "url": "",
+      "fecha_consulta": ""
+    },
+    {
+      "archivo": "Información basica de movilidad UESC.md",
+      "documento_origen": "Información básica de movilidad",
+      "entidad": "Universidade Estadual de Santa Cruz (UESC)",
+      "tipo_fuente": "institucional",
+      "pais_origen": [
+        "TODOS"
+      ],
+      "pais_destino": [
+        "BR"
+      ],
+      "tema": "E-Requisitos académicos del intercambio",
+      "url": "",
+      "fecha_consulta": ""
+    },
+    {
+      "archivo": "Visa_CO.md",
+      "documento_origen": "Colombianos pueden ingresar a Brasil con dos documentos (nota de prensa)",
+      "entidad": "Cancillería de Colombia",
+      "tipo_fuente": "complementaria",
+      "pais_origen": [
+        "CO"
+      ],
+      "pais_destino": [
+        "BR"
+      ],
+      "tema": "C-Requisitos migratorios del país de destino",
+      "url": "https://www.cancilleria.gov.co/sala-de-prensa/noticias/colombianos-pueden-ingresar-brasil-con-dos-documentos-consul-de-brasil",
+      "fecha_consulta": "2026-12-01",
+      "condiciones_y_excepciones": "Nota de prensa dirigida a asistentes al Mundial (turismo), no a estudiantes."
+    },
+    {
+      "archivo": "legalizacao_de_documentos_facil_entre_AR_y_BR.md",
+      "documento_origen": "Legalização de documentos entre Brasil e Argentina pela Apostila da Haia",
+      "entidad": "Blog Registro Civil",
+      "tipo_fuente": "complementaria",
+      "pais_origen": [
+        "AR",
+        "BR"
+      ],
+      "pais_destino": [
+        "AR",
+        "BR"
+      ],
+      "tema": "F-Documentación académica",
+      "url": "https://blog.registrocivil.org.br/legalizacao-de-documentos-entre-brasil-e-argentina-passa-a-ser-realizada-exclusivamente-pela-apostila-da-haia/",
+      "fecha_consulta": "2026-12-01"
+    },
+    {
+      "archivo": "simplifica_de_documentos_internacionales_BR.md",
+      "documento_origen": "Câmara aprova convenção que simplifica legalização de documentos públicos estrangeiros",
+      "entidad": "Recivil",
+      "tipo_fuente": "complementaria",
+      "pais_origen": [
+        "TODOS"
+      ],
+      "pais_destino": [
+        "TODOS"
+      ],
+      "tema": "F-Documentación académica",
+      "url": "https://recivil.com.br/camara-aprova-convencao-que-simplifica-legalizacao-de-documentos-publicos-estrangeiros/",
+      "fecha_consulta": "2026-12-01",
+      "hasta": "ÍNTEGRA DA PROPOSTA"
+    },
+    {
+      "archivo": "Experiencia personal_Intercambio académico CO.md",
+      "documento_origen": "Experiencia personal de estudiante colombiano en la UESC (1)",
+      "entidad": "Experiencia personal",
+      "tipo_fuente": "complementaria",
+      "pais_origen": [
+        "CO"
+      ],
+      "pais_destino": [
+        "BR"
+      ],
+      "tema": "E-Requisitos académicos del intercambio",
+      "url": "",
+      "fecha_consulta": ""
+    },
+    {
+      "archivo": "Experiencia personal_Intercambio académico_CO2.md",
+      "documento_origen": "Experiencia personal de estudiante colombiano en la UESC (2)",
+      "entidad": "Experiencia personal",
+      "tipo_fuente": "complementaria",
+      "pais_origen": [
+        "CO"
+      ],
+      "pais_destino": [
+        "BR"
+      ],
+      "tema": "E-Requisitos académicos del intercambio",
+      "url": "",
+      "fecha_consulta": ""
+    },
+    {
+      "archivo": "Experiencia personal_Intercambio académico_AR.md",
+      "documento_origen": "Experiencia personal de estudiante argentino en la UESC",
+      "entidad": "Experiencia personal",
+      "tipo_fuente": "complementaria",
+      "pais_origen": [
+        "AR"
+      ],
+      "pais_destino": [
+        "BR"
+      ],
+      "tema": "E-Requisitos académicos del intercambio",
+      "url": "",
+      "fecha_consulta": ""
+    },
+    {
+      "archivo": "preguntas_respuestas.md",
+      "documento_origen": "Preguntas y respuestas de un estudiante argentino en la UESC",
+      "entidad": "Experiencia personal",
+      "tipo_fuente": "complementaria",
+      "pais_origen": [
+        "AR"
+      ],
+      "pais_destino": [
+        "BR"
+      ],
+      "tema": "E-Requisitos académicos del intercambio",
+      "url": "",
+      "fecha_consulta": ""
+    },
+    {
+      "archivo": "Ley_26240_AR_BR.md",
+      "documento_origen": "Ley 26.240 - Acuerdo Argentina-Brasil de residencia permanente",
+      "entidad": "Congreso de la Nación Argentina",
+      "tipo_fuente": "oficial",
+      "pais_origen": [
+        "BR"
+      ],
+      "pais_destino": [
+        "AR"
+      ],
+      "tema": "C-Requisitos migratorios del país de destino",
+      "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26240-127841/texto",
+      "fecha_consulta": "2026-12-03"
+    },
+    {
+      "archivo": "Preguntas_frecuentes_residencias_AR.md",
+      "documento_origen": "Preguntas frecuentes - Residencias",
+      "entidad": "Dirección Nacional de Migraciones (Argentina)",
+      "tipo_fuente": "oficial",
+      "pais_origen": [
+        "TODOS"
+      ],
+      "pais_destino": [
+        "AR"
+      ],
+      "tema": "C-Requisitos migratorios del país de destino",
+      "url": "https://www.argentina.gob.ar/node/142205",
+      "fecha_consulta": "2026-12-03"
+    },
+    {
+      "archivo": "Guia_intercambio_UBA_Exactas_AR.md",
+      "documento_origen": "Guía de intercambio internacional de grado (2020)",
+      "entidad": "Universidad de Buenos Aires (Facultad de Ciencias Exactas y Naturales)",
+      "tipo_fuente": "institucional",
+      "pais_origen": [
+        "TODOS"
+      ],
+      "pais_destino": [
+        "AR"
+      ],
+      "tema": "E-Requisitos académicos del intercambio",
+      "url": "https://exactas.uba.ar/wp-content/uploads/2020/11/guia_estudiantes_internacionales_grado_previa.pdf",
+      "fecha_consulta": "2026-12-03"
+    },
+    {
+      "archivo": "Guia_movilidad_entrante_UNAL_CO.md",
+      "documento_origen": "Guía para la movilidad académica entrante (2020)",
+      "entidad": "Universidad Nacional de Colombia (Facultad de Ciencias Humanas)",
+      "tipo_fuente": "institucional",
+      "pais_origen": [
+        "TODOS"
+      ],
+      "pais_destino": [
+        "CO"
+      ],
+      "tema": "E-Requisitos académicos del intercambio",
+      "url": "https://www.humanas.unal.edu.co/2026/application/files/5315/8232/4976/Guia_ME_compressed.pdf",
+      "fecha_consulta": "2026-12-03"
+    },
+    {
+      "archivo": "Circular_3_2023_UNAL_CO.md",
+      "documento_origen": "Circular 3 de 2023 - Ingreso de extranjeros a actividades académicas",
+      "entidad": "Universidad Nacional de Colombia (Rectoría)",
+      "tipo_fuente": "institucional",
+      "pais_origen": [
+        "TODOS"
+      ],
+      "pais_destino": [
+        "CO"
+      ],
+      "tema": "C-Requisitos migratorios del país de destino",
+      "url": "https://www.humanas.unal.edu.co/2026/application/files/7716/7589/6324/Circular-3-2023.pdf",
+      "fecha_consulta": "2026-12-03"
+    },
+    {
+      "archivo": "resolucion_minrelaciones_5488_2022_CO.md",
+      "documento_origen": "Resolución 5488 de 2022 - Nacionalidades exentas de visa",
+      "entidad": "Ministerio de Relaciones Exteriores (Colombia)",
+      "tipo_fuente": "oficial",
+      "pais_origen": [
+        "TODOS"
+      ],
+      "pais_destino": [
+        "CO"
+      ],
+      "tema": "D-Visas y permisos",
+      "url": "https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/8_RESOLUCIONES/RESOLUCIONES%202022/MRE%20Resoluci%C3%B3n%205488%20de%202022%20(Exenci%C3%B3n%20de%20visas%20y%20visas%20en%20tr%C3%A1nsito).pdf",
+      "fecha_consulta": "2026-12-03"
+    },
+    {
+      "archivo": "Ficha_intercambio_UPTC_2026_CO.md",
+      "documento_origen": "Ficha de intercambio 2026-I",
+      "entidad": "Universidad Pedagógica y Tecnológica de Colombia (UPTC)",
+      "tipo_fuente": "institucional",
+      "pais_origen": [
+        "TODOS"
+      ],
+      "pais_destino": [
+        "CO"
+      ],
+      "tema": "E-Requisitos académicos del intercambio",
+      "url": "https://www.uptc.edu.co/sitio/export/sites/default/portal/sitios/universidad/rectoria/relinter/convoc/conv_ent/doc/2026-1/01_fact_sheet_26.pdf",
+      "fecha_consulta": "2026-12-03"
+    },
+    {
+      "archivo": "Guia_intercambio_UNC_AR.md",
+      "documento_origen": "Soy Internacional - Hacer un intercambio",
+      "entidad": "Universidad Nacional de Córdoba (UNC)",
+      "tipo_fuente": "institucional",
+      "pais_origen": [
+        "TODOS"
+      ],
+      "pais_destino": [
+        "AR"
+      ],
+      "tema": "E-Requisitos académicos del intercambio",
+      "url": "https://estudiantes.internacionales.unc.edu.ar/",
+      "fecha_consulta": "2026-12-03"
+    },
+    {
+      "archivo": "Universidades_federales_MEC_BR.md",
+      "documento_origen": "Universidades federales de Brasil por estado (2025)",
+      "entidad": "Ministério da Educação (Brasil)",
+      "tipo_fuente": "oficial",
+      "pais_origen": [
+        "TODOS"
+      ],
+      "pais_destino": [
+        "BR"
+      ],
+      "tema": "E-Requisitos académicos del intercambio",
+      "url": "https://www.gov.br/mec/pt-br/assuntos/es/universidades-federais",
+      "fecha_consulta": "2026-12-03"
+    },
+    {
+      "archivo": "Universidades_SPU_2024_AR.md",
+      "documento_origen": "Listado de instituciones universitarias (2024)",
+      "entidad": "Subsecretaría de Políticas Universitarias (Argentina)",
+      "tipo_fuente": "oficial",
+      "pais_origen": [
+        "TODOS"
+      ],
+      "pais_destino": [
+        "AR"
+      ],
+      "tema": "E-Requisitos académicos del intercambio",
+      "url": "https://argentina.gob.ar/sites/default/files/2024_m12_-_instituciones_universitarias_1.pdf",
+      "fecha_consulta": "2026-12-03"
+    },
+    {
+      "archivo": "Universidades_MEN_2022_CO.md",
+      "documento_origen": "Instituciones de educación superior (datos de julio de 2022)",
+      "entidad": "Ministerio de Educación Nacional (Colombia)",
+      "tipo_fuente": "oficial",
+      "pais_origen": [
+        "TODOS"
+      ],
+      "pais_destino": [
+        "CO"
+      ],
+      "tema": "E-Requisitos académicos del intercambio",
+      "url": "https://www.datos.gov.co/d/n5yy-8nav",
+      "fecha_consulta": "2026-12-03"
+    },
+    {
+      "archivo": "Convocatoria_ESCALA_UBA_2026_BR.md",
+      "documento_origen": "Convocatoria ESCALA Estudiantes de Grado, 2.º semestre de 2026 (cerrada en mayo de 2026)",
+      "entidad": "Universidad de Buenos Aires (Facultad de Ciencias Exactas y Naturales)",
+      "tipo_fuente": "institucional",
+      "pais_origen": [
+        "AR"
+      ],
+      "pais_destino": [
+        "BR"
+      ],
+      "tema": "E-Requisitos académicos del intercambio",
+      "url": "https://internacionales.exactas.uba.ar/wp-content/uploads/2026/04/Convocatoria-ESCALA-Estudiantes-de-Grado-2%C2%B0-2026_FCEN.pdf",
+      "fecha_consulta": "2026-12-03"
+    },
+    {
+      "archivo": "Convocatoria_PILA_Icesi_2026_BR.md",
+      "documento_origen": "Convocatoria PILA presencial 2026-2 (cerrada en mayo de 2026)",
+      "entidad": "Universidad Icesi",
+      "tipo_fuente": "institucional",
+      "pais_origen": [
+        "CO"
+      ],
+      "pais_destino": [
+        "BR"
+      ],
+      "tema": "E-Requisitos académicos del intercambio",
+      "url": "https://www.icesi.edu.co/wp-content/uploads/2026/04/convocatoria-pila-presencial-2026-2-UFSM-BRA.pdf",
+      "fecha_consulta": "2026-12-03"
+    },
+    {
+      "archivo": "Convocatoria_PILA_Unilibre_2026_BR.md",
+      "documento_origen": "Convocatoria PILA 2026-2 (cerrada en mayo de 2026)",
+      "entidad": "Universidad Libre (Colombia)",
+      "tipo_fuente": "institucional",
+      "pais_origen": [
+        "CO"
+      ],
+      "pais_destino": [
+        "BR"
+      ],
+      "tema": "E-Requisitos académicos del intercambio",
+      "url": "https://www.unilibre.edu.co/wp-content/uploads/2026/04/ORI-2026-016.pdf",
+      "fecha_consulta": "2026-12-03"
+    },
+    {
+      "archivo": "Convocatoria_AUGM_PILA_UFG_2026.md",
+      "documento_origen": "Edital SRI 04/2026 - Mobilidade AUGM e PILA (cerrada en mayo de 2026)",
+      "entidad": "Universidade Federal de Goiás (UFG)",
+      "tipo_fuente": "institucional",
+      "pais_origen": [
+        "BR"
+      ],
+      "pais_destino": [
+        "AR",
+        "CO"
+      ],
+      "tema": "E-Requisitos académicos del intercambio",
+      "url": "https://files.cercomp.ufg.br/weby/up/92/o/SEI_6223106_Edital_330_%281%29.pdf",
+      "fecha_consulta": "2026-12-03"
+    },
+    {
+      "archivo": "Convocatoria_PILA_UFVJM_2026.md",
+      "documento_origen": "Edital 01/2026 - PILA presencial 2026-2 (cerrada en mayo de 2026)",
+      "entidad": "Universidade Federal dos Vales do Jequitinhonha e Mucuri (UFVJM)",
+      "tipo_fuente": "institucional",
+      "pais_origen": [
+        "BR"
+      ],
+      "pais_destino": [
+        "AR",
+        "CO"
+      ],
+      "tema": "E-Requisitos académicos del intercambio",
+      "url": "https://portal.ufvjm.edu.br/editais/dri/2026/edital-01-2026-dri/sei_2086420_edital_pila.pdf",
+      "fecha_consulta": "2026-12-03"
+    }
+  ],
+  "excluidas": [
+    {
+      "archivo": "Informe_deep_research_MovAcademica_AR_BR_CO.md",
+      "motivo": "Posiblemente generado con IA; contradijo a la Resolución 5477 (exención de 180 días) y el modelo lo usó como único respaldo."
+    },
+    {
+      "archivo": "qa_fixtures.yaml",
+      "motivo": "Datos [SIMULADO] con URLs falsas; solo es plantilla de metadatos."
+    },
+    {
+      "archivo": "exemplar de assinante da imprensa nacional_BR.md",
+      "motivo": "Sobre Mercosul solo contiene trámites de personas concretas, no requisitos."
+    },
+    {
+      "archivo": "Informe de Análisis Normativo e Institucional AR y CO.pdf",
+      "motivo": "Parece generado con IA (informe \"deep research\"): se usaron en su lugar los documentos originales."
+    },
+    {
+      "archivo": "Informe Consolidado sobre Requisitos de Admisión Universitaria Colombia y Argentina.pdf",
+      "motivo": "Parece generado con IA (informe \"deep research\"): se usaron en su lugar los documentos originales."
+    }
+  ]
+}

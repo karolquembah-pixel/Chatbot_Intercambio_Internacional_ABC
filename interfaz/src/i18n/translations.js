@@ -110,16 +110,21 @@ export const TRANSLATIONS = {
         editRoute: 'Editar ruta',
         newQuery: 'Nueva consulta',
       },
-      demoNotice:
-        'Modo demostración (frontend): las respuestas son provisionales para probar la interfaz y aún no consultan el sistema RAG ni fuentes oficiales.',
       message: {
         assistantName: 'ABC',
         userName: 'Tú',
-        demoBadge: 'Demostración',
         copy: 'Copiar',
         copied: 'Copiado',
         copyAriaLabel: 'Copiar respuesta de ABC',
         stoppedNote: 'Respuesta detenida.',
+        error: 'No pude obtener una respuesta. Intenta de nuevo.',
+        busy: 'Hay muchas preguntas en este momento. Espera un minuto e intenta de nuevo.',
+      },
+      sources: {
+        title: 'Fuentes',
+        oficial: 'Oficial',
+        institucional: 'Universidad',
+        complementaria: 'Complementaria',
       },
       status: {
         preparing: 'ABC está preparando una respuesta…',
@@ -139,20 +144,6 @@ export const TRANSLATIONS = {
         '¡Hola! Soy ABC, tu asistente de intercambio académico. Ya tengo registrada tu ruta de {origin} a {destination} con nacionalidad {primary}, así que no necesitas volver a indicarme esos datos.\n\n¿Qué te gustaría consultar sobre tu intercambio hoy?',
       welcomeDual:
         '¡Hola! Soy ABC, tu asistente de intercambio académico. Ya tengo registrada tu ruta de {origin} a {destination}, con nacionalidad principal {primary} y segunda nacionalidad {second}, así que no necesitas volver a indicarme esos datos.\n\n¿Qué te gustaría consultar sobre tu intercambio hoy?',
-      demoReplies: {
-        greeting:
-          '¡Hola! Con gusto te acompaño en la preparación de tu intercambio de {origin} a {destination} ({nationalitySummary}).\n\nPuedes preguntarme libremente sobre trámites migratorios, requisitos universitarios, documentos o pasos generales. (Respuesta de demostración provisional sin conexión al sistema RAG ni fuentes oficiales en esta etapa).',
-        vagueOrBroad:
-          'Para orientarte mejor en tu intercambio de {origin} a {destination} ({nationalitySummary}), ¿te gustaría enfocarte primero en los trámites migratorios y de visa, o en los requisitos académicos de la universidad?\n\n(Respuesta de demostración provisional de la interfaz; en esta etapa aún no se consultan fuentes oficiales).',
-        migration:
-          'Entendido. Para tu ruta de {origin} a {destination} ({nationalitySummary}), en la versión conectada al backend y al RAG aquí recibirás orientación migratoria personalizada y diferenciada según tu nacionalidad, junto con los enlaces oficiales aplicables.\n\nPor ahora, esta es una respuesta de demostración provisional de la interfaz. Si lo deseas, puedes contarme cuánto tiempo durará tu intercambio para tenerlo en cuenta en la conversación.',
-        academic:
-          'Claro. Para tu intercambio de {origin} a {destination}, ABC separa los requisitos académicos o institucionales de la universidad de las obligaciones migratorias legales.\n\nEsta es una respuesta de demostración provisional: cuando el backend y el RAG estén integrados, aquí se mostrarán los requisitos verificados y sus fuentes oficiales correspondientes.',
-        outOfScope:
-          'Mi función está enfocada exclusivamente en orientarte sobre intercambios académicos entre Colombia, Brasil y Argentina, incluyendo sus procedimientos migratorios y universitarios.\n\nSi tienes alguna duda sobre tu intercambio de {origin} a {destination}, estaré encantado de ayudarte. (Respuesta de demostración provisional).',
-        generalExchange:
-          'Gracias por tu consulta sobre tu intercambio de {origin} a {destination} ({nationalitySummary}).\n\nEsta respuesta es una demostración provisional de la interfaz conversacional en frontend. Cuando se integre con el backend y la base de conocimiento RAG, ABC responderá con información verificada y fuentes oficiales. ¿Deseas profundizar en algún punto específico?',
-      },
     },
   },
   'pt-BR': {
@@ -258,16 +249,21 @@ export const TRANSLATIONS = {
         editRoute: 'Editar rota',
         newQuery: 'Nova consulta',
       },
-      demoNotice:
-        'Modo demonstração (frontend): as respostas são provisórias para testar a interface e ainda não consultam o sistema RAG nem fontes oficiais.',
       message: {
         assistantName: 'ABC',
         userName: 'Você',
-        demoBadge: 'Demonstração',
         copy: 'Copiar',
         copied: 'Copiado',
         copyAriaLabel: 'Copiar resposta do ABC',
         stoppedNote: 'Resposta interrompida.',
+        error: 'Não consegui obter uma resposta. Tente novamente.',
+        busy: 'Há muitas perguntas neste momento. Espere um minuto e tente novamente.',
+      },
+      sources: {
+        title: 'Fontes',
+        oficial: 'Oficial',
+        institucional: 'Universidade',
+        complementaria: 'Complementar',
       },
       status: {
         preparing: 'ABC está preparando uma resposta…',
@@ -287,20 +283,6 @@ export const TRANSLATIONS = {
         'Olá! Sou o ABC, seu assistente de intercâmbio acadêmico. Já tenho registrada a sua rota de {origin} para {destination} com nacionalidade {primary}, então não precisa informar esses dados novamente.\n\nO que você gostaria de perguntar sobre o seu intercâmbio hoje?',
       welcomeDual:
         'Olá! Sou o ABC, seu assistente de intercâmbio acadêmico. Já tenho registrada a sua rota de {origin} para {destination}, com nacionalidade principal {primary} e segunda nacionalidade {second}, então não precisa informar esses dados novamente.\n\nO que você gostaria de perguntar sobre o seu intercâmbio hoje?',
-      demoReplies: {
-        greeting:
-          'Olá! Será um prazer acompanhar você na preparação do seu intercâmbio de {origin} para {destination} ({nationalitySummary}).\n\nVocê pode me perguntar livremente sobre trâmites migratórios, requisitos universitários, documentos ou etapas gerais. (Resposta de demonstração provisória sem conexão com o sistema RAG nem fontes oficiais nesta etapa).',
-        vagueOrBroad:
-          'Para orientar você melhor no seu intercâmbio de {origin} para {destination} ({nationalitySummary}), gostaria de focar primeiro nos trâmites migratórios e de visto ou nos requisitos acadêmicos da universidade?\n\n(Resposta de demonstração provisória da interface; nesta etapa ainda não há consulta a fontes oficiais).',
-        migration:
-          'Entendido. Para sua rota de {origin} para {destination} ({nationalitySummary}), na versão conectada ao backend e ao RAG você receberá aqui orientação migratória personalizada de acordo com sua nacionalidade, junto com os links oficiais aplicáveis.\n\nPor enquanto, esta é uma resposta de demonstração provisória da interface. Se quiser, pode me contar quanto tempo durará seu intercâmbio para considerarmos na conversa.',
-        academic:
-          'Claro. Para o seu intercâmbio de {origin} para {destination}, o ABC separa os requisitos acadêmicos ou institucionais da universidade das obrigações migratórias legais.\n\nEsta é uma resposta de demonstração provisória: quando o backend e o RAG estiverem integrados, os requisitos verificados e suas fontes oficiais serão exibidos aqui.',
-        outOfScope:
-          'Minha função é focada exclusivamente em orientar sobre intercâmbios acadêmicos entre Colômbia, Brasil e Argentina, incluindo seus procedimentos migratórios e universitários.\n\nSe tiver alguma dúvida sobre o seu intercâmbio de {origin} para {destination}, ficarei feliz em ajudar. (Resposta de demonstração provisória).',
-        generalExchange:
-          'Obrigado pela sua pergunta sobre o intercâmbio de {origin} para {destination} ({nationalitySummary}).\n\nEsta resposta é uma demonstração provisória da interface conversacional no frontend. Quando houver integração com o backend e a base de conhecimento RAG, o ABC responderá com informações verificadas e fontes oficiais. Gostaria de detalhar algum ponto específico?',
-      },
     },
   },
   en: {
@@ -406,16 +388,21 @@ export const TRANSLATIONS = {
         editRoute: 'Edit route',
         newQuery: 'New conversation',
       },
-      demoNotice:
-        'Demo mode (frontend): responses shown are provisional interface demonstrations and do not query the RAG system or official sources yet.',
       message: {
         assistantName: 'ABC',
         userName: 'You',
-        demoBadge: 'Demo',
         copy: 'Copy',
         copied: 'Copied',
         copyAriaLabel: 'Copy ABC response',
         stoppedNote: 'Response stopped.',
+        error: 'I could not get an answer. Please try again.',
+        busy: 'There are too many questions right now. Wait a minute and try again.',
+      },
+      sources: {
+        title: 'Sources',
+        oficial: 'Official',
+        institucional: 'University',
+        complementaria: 'Supplementary',
       },
       status: {
         preparing: 'ABC is preparing a response…',
@@ -435,20 +422,6 @@ export const TRANSLATIONS = {
         'Hello! I am ABC, your academic exchange assistant. I already have your route from {origin} to {destination} with {primary} nationality, so you do not need to enter those details again.\n\nWhat would you like to ask about your exchange today?',
       welcomeDual:
         'Hello! I am ABC, your academic exchange assistant. I already have your route from {origin} to {destination}, with {primary} primary nationality and {second} second nationality, so you do not need to enter those details again.\n\nWhat would you like to ask about your exchange today?',
-      demoReplies: {
-        greeting:
-          'Hello! I am glad to help you prepare your exchange from {origin} to {destination} ({nationalitySummary}).\n\nFeel free to ask about migration procedures, university requirements, documents, or general steps. (Provisional interface demo response; not connected to the RAG system or official sources at this stage).',
-        vagueOrBroad:
-          'To guide you better on your exchange from {origin} to {destination} ({nationalitySummary}), would you like to focus first on migration and visa procedures, or on university academic requirements?\n\n(Provisional interface demo response; official sources are not queried at this stage).',
-        migration:
-          'Understood. For your route from {origin} to {destination} ({nationalitySummary}), once connected to the backend and RAG system, you will receive tailored migration guidance based on your nationality along with applicable official links.\n\nFor now, this is a provisional interface demonstration response. If you would like, let me know how long your exchange will last so we can keep it in mind.',
-        academic:
-          'Of course. For your exchange from {origin} to {destination}, ABC separates university academic or institutional requirements from legal migration obligations.\n\nThis is a provisional demonstration response: once the backend and RAG system are integrated, verified requirements and official sources will appear here.',
-        outOfScope:
-          'My role is focused exclusively on helping with academic exchanges between Colombia, Brazil, and Argentina, including their migration and university procedures.\n\nIf you have any questions about your exchange from {origin} to {destination}, I will be glad to help. (Provisional demonstration response).',
-        generalExchange:
-          'Thank you for your question about your exchange from {origin} to {destination} ({nationalitySummary}).\n\nThis reply is a provisional frontend interface demonstration. Once integrated with the backend and RAG knowledge base, ABC will answer using verified information and official sources. Would you like to focus on a specific aspect?',
-      },
     },
   },
 };
